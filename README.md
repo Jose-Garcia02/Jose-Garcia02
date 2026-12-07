@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hola, soy José Antonio García Pérez 👋
 
-<!--
-**Jose-Garcia02/Jose-Garcia02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería Informática en la Universidad Nacional de Trujillo (Quinto Superior). Enfocado en el desarrollo de software Full-Stack, arquitectura backend y automatización.
 
-Here are some ideas to get you started:
+- 🔭 Actualmente desarrollando soluciones web y sistemas empresariales.
+- 🌱 Profundizando en arquitectura de software, despliegue con Docker y buenas prácticas de testing.
+- 🎓 Certificación Cisco CCNAv7: Introduction to Networks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tecnologías y Herramientas
+`Java` · `Python` · `TypeScript` · `JavaScript` · `PHP` · `SQL`  
+`React` · `NestJS` · `Node.js` · `WordPress` · `Moodle`  
+`MySQL` · `SQLite` · `Docker` · `Linux` · `Git` · `Android Studio`
+
+#### Contacto
+- LinkedIn: [linkedin.com/in/jose-antonio-garcia-perez-b33284345](https://www.linkedin.com/in/jose-antonio-garcia-perez-b33284345)
+- Email: jagarciape@unitru.edu.pe
