@@ -1,16 +1,17 @@
-### Hola, soy José Antonio García Pérez 👋
+# Hola, soy José García 👋
 
-Estudiante de Ingeniería Informática en la Universidad Nacional de Trujillo (Quinto Superior). Enfocado en el desarrollo de software Full-Stack, arquitectura backend y automatización.
-
-- 🔭 Actualmente desarrollando soluciones web y sistemas empresariales.
-- 🌱 Profundizando en arquitectura de software, despliegue con Docker y buenas prácticas de testing.
-- 🎓 Certificación Cisco CCNAv7: Introduction to Networks.
+Estudiante de Ingeniería Informática en la Universidad Nacional de Trujillo, enfocado en el desarrollo web y de software.
 
 #### Tecnologías y Herramientas
-`Java` · `Python` · `TypeScript` · `JavaScript` · `PHP` · `SQL`  
-`React` · `NestJS` · `Node.js` · `WordPress` · `Moodle`  
-`MySQL` · `SQLite` · `Docker` · `Linux` · `Git` · `Android Studio`
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,py,ts,js" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=react,nestjs,nodejs,html,css" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgresql,docker,linux,git" />
+</p>
 
 #### Contacto
-- LinkedIn: [linkedin.com/in/jose-antonio-garcia-perez-b33284345](https://www.linkedin.com/in/jose-antonio-garcia-perez-b33284345)
-- Email: jagarciape@unitru.edu.pe
+- **LinkedIn:** [linkedin.com/in/jose-antonio-garcia-perez-b33284345](https://www.linkedin.com/in/jose-antonio-garcia-perez-b33284345)
+- **Correo:** jagarciape@unitru.edu.pe
